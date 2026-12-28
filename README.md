@@ -182,4 +182,4 @@ Nothing enters the game until Byte reviews it and Nick or Wes approves it. A mer
 
 ## Usage rights
 
-See the usage-rights section in [CONTRIBUTING.md](CONTRIBUTING.md). It is a **DRAFT, pending owner approval**.
+See the usage-rights section in [CONTRIBUTING.md](CONTRIBUTING.md).
