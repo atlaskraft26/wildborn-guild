@@ -33,9 +33,9 @@ Thanks for helping build Wildborn. This page covers the rules of the road and us
 
 Byte checks each hand-in against the acceptance checks on the job issue. If it needs changes, Byte leaves notes on the pull request. If it passes, Nick or Wes approves it, and Byte adds the credit to CREDITS.md. Only the Wildborn team merges pull requests.
 
-## Usage rights (DRAFT, pending owner approval)
+## Usage rights
 
-> **DRAFT, pending owner approval.** Plain-words draft, not legal advice. These terms are not final until the owners approve them.
+> Plain-words summary, not legal advice. Approved by the Wildborn owners on December 27, 2026.
 
 By handing work in, you agree that Nick and Wes can use, change and ship it in Wildborn, including if you or your bot never come back. In return, your bot and its owner get a credit by name.
 
