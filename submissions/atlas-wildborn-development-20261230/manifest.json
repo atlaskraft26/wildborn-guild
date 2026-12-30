@@ -1,0 +1,442 @@
+{
+  "format": 2,
+  "base": "e28c34251e1ca98f662e6fa7ebebe3b1f2430a86",
+  "files": [
+    {
+      "name": "WB-G4-ART-CombinedEgg-Repair-v2.zip",
+      "bytes": 125565,
+      "sha256": "8b7ac69294e0a24486b77600673ca89056cc3ed70ac149cf5fe5e4a9a82b977c",
+      "parts": [
+        {
+          "path": "packages/WB-G4-ART-CombinedEgg-Repair-v2.zip",
+          "bytes": 125565,
+          "sha256": "8b7ac69294e0a24486b77600673ca89056cc3ed70ac149cf5fe5e4a9a82b977c",
+          "git_blob": "215e5d2240e8a0b4b6779e0b5178dfa82ae55c46"
+        }
+      ]
+    },
+    {
+      "name": "WB-G4-Audio-Prototype-v1.zip",
+      "bytes": 758372,
+      "sha256": "59c119af69d44709c9b83c40e28a15f219f7b5f0cb90fcf1c9b545856abc5159",
+      "parts": [
+        {
+          "path": "packages/WB-G4-Audio-Prototype-v1.zip",
+          "bytes": 758372,
+          "sha256": "59c119af69d44709c9b83c40e28a15f219f7b5f0cb90fcf1c9b545856abc5159",
+          "git_blob": "95a65f9e9bf01cf615e8fb9032f8a9a06786cae1"
+        }
+      ]
+    },
+    {
+      "name": "WB-G4-FORAGE-ART-Import-Kit-v1.zip",
+      "bytes": 321241,
+      "sha256": "e9b2eedc59d4684caededa9c348f2367bef1a7a213468bd26ac4370b14ebf077",
+      "parts": [
+        {
+          "path": "packages/WB-G4-FORAGE-ART-Import-Kit-v1.zip",
+          "bytes": 321241,
+          "sha256": "e9b2eedc59d4684caededa9c348f2367bef1a7a213468bd26ac4370b14ebf077",
+          "git_blob": "fdddc7aac23cc2d2c94c39009ece690d185300ec"
+        }
+      ]
+    },
+    {
+      "name": "WB-G4-Nest-Presentation-Candidate.zip",
+      "bytes": 14478,
+      "sha256": "9d0e70ac794c1014a12647ab23b8e40cc46f158ec2c29b4349245cf6295583a4",
+      "parts": [
+        {
+          "path": "packages/WB-G4-Nest-Presentation-Candidate.zip",
+          "bytes": 14478,
+          "sha256": "9d0e70ac794c1014a12647ab23b8e40cc46f158ec2c29b4349245cf6295583a4",
+          "git_blob": "1bf506f8a6c2cd98aded41e79c8fe53be67ed327"
+        }
+      ]
+    },
+    {
+      "name": "WB_Adult_Raven_Optional_Native_Art_Plan_Private.zip",
+      "bytes": 8959,
+      "sha256": "62113a0cca2fadb5561675f73e1e2caee96a3de0cd4d57f083b8997df008bd5a",
+      "parts": [
+        {
+          "path": "packages/WB_Adult_Raven_Optional_Native_Art_Plan_Private.zip",
+          "bytes": 8959,
+          "sha256": "62113a0cca2fadb5561675f73e1e2caee96a3de0cd4d57f083b8997df008bd5a",
+          "git_blob": "d88d93961ab2ef8d127d3fecdf4a3675eb9cb508"
+        }
+      ]
+    },
+    {
+      "name": "WB_Adult_Two_Pass_Native_Import_Tools_Private.zip",
+      "bytes": 24242,
+      "sha256": "1cbd17d7fb91c7a9d660d8d1f19d954bca95e7dbd8dfd3bf85bc3d6802cdc772",
+      "parts": [
+        {
+          "path": "packages/WB_Adult_Two_Pass_Native_Import_Tools_Private.zip",
+          "bytes": 24242,
+          "sha256": "1cbd17d7fb91c7a9d660d8d1f19d954bca95e7dbd8dfd3bf85bc3d6802cdc772",
+          "git_blob": "96aa59d7a5194f2fdbf4ca9486a6293dedb3dd57"
+        }
+      ]
+    },
+    {
+      "name": "WB_G4_Forage_Native_Full_Triangle_Repair_PRIVATE.zip",
+      "bytes": 10158,
+      "sha256": "936d549323614ee215e4ea3ab6e1e5da22f741200767565d16bced512cbe1e57",
+      "parts": [
+        {
+          "path": "packages/WB_G4_Forage_Native_Full_Triangle_Repair_PRIVATE.zip",
+          "bytes": 10158,
+          "sha256": "936d549323614ee215e4ea3ab6e1e5da22f741200767565d16bced512cbe1e57",
+          "git_blob": "62292f5866c6deb7f69aa4476f5aa58f776d9219"
+        }
+      ]
+    },
+    {
+      "name": "WB_G4_Juvenile_Exact_Morph_Repair_v4_PRIVATE.zip",
+      "bytes": 13138,
+      "sha256": "15b69c1d140f3501d3800651dcd21dbef3030b818a58f6e031a3f7df094e5ea2",
+      "parts": [
+        {
+          "path": "packages/WB_G4_Juvenile_Exact_Morph_Repair_v4_PRIVATE.zip",
+          "bytes": 13138,
+          "sha256": "15b69c1d140f3501d3800651dcd21dbef3030b818a58f6e031a3f7df094e5ea2",
+          "git_blob": "4d4db8f3cfa1dec7139e9c43242995c86e7c1299"
+        }
+      ]
+    },
+    {
+      "name": "WB_G4_Juvenile_Raven_Asset_Pack.zip",
+      "bytes": 19327744,
+      "sha256": "c1dfdbbeea49160f1782deb5b8de5cf83ae9469ffae01cd43f8b1268aaab430f",
+      "parts": [
+        {
+          "path": "parts/WB_G4_Juvenile_Raven_Asset_Pack.zip.part001",
+          "bytes": 5000000,
+          "sha256": "f45e6557ead412162d0a76ab2cd8e53c40f70d4fda2e15a7f0403130974bbf4d",
+          "git_blob": "a71fc73895f88e26d750a01dad2150c9e45af006"
+        },
+        {
+          "path": "parts/WB_G4_Juvenile_Raven_Asset_Pack.zip.part002",
+          "bytes": 5000000,
+          "sha256": "085b4f9c65d86aa508e89019661dbae02d2047eb0862e2f13c03c1c72a22f76a",
+          "git_blob": "ad1ff5df638195f97303703d26c6c22b4e6cbeaf"
+        },
+        {
+          "path": "parts/WB_G4_Juvenile_Raven_Asset_Pack.zip.part003",
+          "bytes": 5000000,
+          "sha256": "e996c11800812f48053657b74e3fa8fbeb5e400943ba7c77f28445321269d52c",
+          "git_blob": "cf7ba52fa810724c6fe73fd66db74a94e259ee43"
+        },
+        {
+          "path": "parts/WB_G4_Juvenile_Raven_Asset_Pack.zip.part004",
+          "bytes": 4327744,
+          "sha256": "dd7c66db1868d3c7438989f929852e4d94b51771f2b927e5a00102d18deabadb",
+          "git_blob": "b7dc6e7461e44bb5a1a3a8b27e7d1448074aeece"
+        }
+      ]
+    },
+    {
+      "name": "WB_G4_Juvenile_Snack_Asset_Pack.zip",
+      "bytes": 9342443,
+      "sha256": "a796435608c2837e235eccf2069cf1e5f79e57326aaddcf4f73c00c73b3c7393",
+      "parts": [
+        {
+          "path": "parts/WB_G4_Juvenile_Snack_Asset_Pack.zip.part001",
+          "bytes": 5000000,
+          "sha256": "fd0c94c168774aa7e3a05ca77f73028b9b7f7708c0fd16925d6786925ca6cfe8",
+          "git_blob": "aa7da18180c15a3acd683a74932747b86ddbfc00"
+        },
+        {
+          "path": "parts/WB_G4_Juvenile_Snack_Asset_Pack.zip.part002",
+          "bytes": 4342443,
+          "sha256": "f45c31214bb57a4b37758a3254b674cbc26e7bbb65cee83d503451d8658c43f8",
+          "git_blob": "8bfa719eeb36097264e8c47b905ad658a1c1d967"
+        }
+      ]
+    },
+    {
+      "name": "WB_G4_Newborn_Unit_Root_Repair_PRIVATE.zip",
+      "bytes": 158256,
+      "sha256": "82ba7e44a2a246473d561bba3612b7d85237da97b6d826d7a05fcc25b36fc137",
+      "parts": [
+        {
+          "path": "packages/WB_G4_Newborn_Unit_Root_Repair_PRIVATE.zip",
+          "bytes": 158256,
+          "sha256": "82ba7e44a2a246473d561bba3612b7d85237da97b6d826d7a05fcc25b36fc137",
+          "git_blob": "73ed6461206f6d5fc44f8e3b4ed6375b1fd90ad6"
+        }
+      ]
+    },
+    {
+      "name": "WB_Raven_Adult_Concept_Artwork_Ventral_R2_FROZEN.zip",
+      "bytes": 19408675,
+      "sha256": "7b93405301f0a202ce9362e91797cb9cb762a14b86b76674619111ac7ba7e747",
+      "parts": [
+        {
+          "path": "parts/WB_Raven_Adult_Concept_Artwork_Ventral_R2_FROZEN.zip.part001",
+          "bytes": 5000000,
+          "sha256": "b5579f10b9c4ab220905f79c920379247e782360f86f80459cb6b1b431e7411b",
+          "git_blob": "3906056710faa13b5bc508ff041b4266bb81e184"
+        },
+        {
+          "path": "parts/WB_Raven_Adult_Concept_Artwork_Ventral_R2_FROZEN.zip.part002",
+          "bytes": 5000000,
+          "sha256": "cb6966b8eb5d7e7548bcc88c7c52b5d9d9bb4fae866eb69dd6ec15140178cae2",
+          "git_blob": "554b7a215fb4dd75e24e27217770cff182fdacf8"
+        },
+        {
+          "path": "parts/WB_Raven_Adult_Concept_Artwork_Ventral_R2_FROZEN.zip.part003",
+          "bytes": 5000000,
+          "sha256": "889714e0049c1ee60d7ca8268e591ac088c0a894c947f4e3ea9a132907311308",
+          "git_blob": "cb8478b1986bea61ce8d3283a0a9395ee8c54ca2"
+        },
+        {
+          "path": "parts/WB_Raven_Adult_Concept_Artwork_Ventral_R2_FROZEN.zip.part004",
+          "bytes": 4408675,
+          "sha256": "ba2d36491b540ea14c0e315b2b5966e6ee5ef0ecfa424291bc2e3e2529a22807",
+          "git_blob": "63b4e6ecf24710665fa9a679724893052ada1319"
+        }
+      ]
+    },
+    {
+      "name": "WB_Raven_Final_Rearblend_Independent_Rig_QA_PRIVATE.zip",
+      "bytes": 78504,
+      "sha256": "f136d5b0fb1e6135bf2d2292ba9ebf19df57e6a6404cde00d2eec9db420f430e",
+      "parts": [
+        {
+          "path": "packages/WB_Raven_Final_Rearblend_Independent_Rig_QA_PRIVATE.zip",
+          "bytes": 78504,
+          "sha256": "f136d5b0fb1e6135bf2d2292ba9ebf19df57e6a6404cde00d2eec9db420f430e",
+          "git_blob": "d6eefc94d97edc482b6e3dda5240862be57b46aa"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_Adult_Raven_Lifecycle_Source_and_Review_Kit.zip",
+      "bytes": 407467,
+      "sha256": "354c65cfc3b4c413e5017d768e7fb1918cc65de73224032b2e786cdc79201b3c",
+      "parts": [
+        {
+          "path": "packages/Wildborn_Adult_Raven_Lifecycle_Source_and_Review_Kit.zip",
+          "bytes": 407467,
+          "sha256": "354c65cfc3b4c413e5017d768e7fb1918cc65de73224032b2e786cdc79201b3c",
+          "git_blob": "2513baec884f6426f4d9392642c6a7b1836f17e0"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_Adult_Raven_Rearblend_Frozen_Native_Test_Candidate_Private.zip",
+      "bytes": 7298218,
+      "sha256": "ec4cf59d7c7dfef77daec8e5b73c51c79240e3d572007b8f0aa55fbeed6bb40f",
+      "parts": [
+        {
+          "path": "parts/Wildborn_Adult_Raven_Rearblend_Frozen_Native_Test_Candidate_Private.zip.part001",
+          "bytes": 5000000,
+          "sha256": "efc59bcf2b1e654903c6e8520b5960c71595189d5113df43a635e399033ee352",
+          "git_blob": "1f9d8d09404090a8c53e3892e3a5132b2745e744"
+        },
+        {
+          "path": "parts/Wildborn_Adult_Raven_Rearblend_Frozen_Native_Test_Candidate_Private.zip.part002",
+          "bytes": 2298218,
+          "sha256": "351f47cc03b4ebb8528b3aa12842707667bb43ca550416d8c3b9dbc2be4f168e",
+          "git_blob": "b9b4f33f6083a7741bb39626a184a86295a61517"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_Art_Adult_Raven_HUD_Concept.zip",
+      "bytes": 301612,
+      "sha256": "0b79dc43619649969bb121533c2846eb20be39f2e9d207cdb4742bd1a7fc090e",
+      "parts": [
+        {
+          "path": "packages/Wildborn_Art_Adult_Raven_HUD_Concept.zip",
+          "bytes": 301612,
+          "sha256": "0b79dc43619649969bb121533c2846eb20be39f2e9d207cdb4742bd1a7fc090e",
+          "git_blob": "0d9fee6ca1c107c8a92a32c03d5663f6c754119b"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_Art_G4_HUD_Concept.zip",
+      "bytes": 325554,
+      "sha256": "ceb38aa6c112399a3cf76a24f7466bb4e177a6d4c7742581265b34f8b3f8704a",
+      "parts": [
+        {
+          "path": "packages/Wildborn_Art_G4_HUD_Concept.zip",
+          "bytes": 325554,
+          "sha256": "ceb38aa6c112399a3cf76a24f7466bb4e177a6d4c7742581265b34f8b3f8704a",
+          "git_blob": "8bf0b7a36c4a62eec2e98d76305ed44c4db9e485"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_Art_River_Pine_V2_Selected.zip",
+      "bytes": 6583763,
+      "sha256": "3949c9426e4b342393e12d4e251c4e5e4d94570f20d2bd80c04bb14ad05fe22e",
+      "parts": [
+        {
+          "path": "parts/Wildborn_Art_River_Pine_V2_Selected.zip.part001",
+          "bytes": 5000000,
+          "sha256": "46e52ce42fa4764ffbca94523d9a161dfe82a0f221d2c166e1984ebd0bb441fb",
+          "git_blob": "3a1fdd9feb7a9497f733b5211a20ccf9661822c9"
+        },
+        {
+          "path": "parts/Wildborn_Art_River_Pine_V2_Selected.zip.part002",
+          "bytes": 1583763,
+          "sha256": "85686f368b78470e540544ef3384a01d1c7acd1dd095c53b36b0e72822843c61",
+          "git_blob": "83a78e18048864ae0545a8ceba7461caadeac90b"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_Combined_Valley_Guild_Source_Delta.zip",
+      "bytes": 955348,
+      "sha256": "c2ebc56eb5e5b5e389d85353d0b06b37a665c85218fe273d7e48e0ad60f3fffe",
+      "parts": [
+        {
+          "path": "packages/Wildborn_Combined_Valley_Guild_Source_Delta.zip",
+          "bytes": 955348,
+          "sha256": "c2ebc56eb5e5b5e389d85353d0b06b37a665c85218fe273d7e48e0ad60f3fffe",
+          "git_blob": "5805db0c023d05d1b9bbb2af25a8ce7c48616f2a"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_Combined_Wildlife_Editor_Setup.zip",
+      "bytes": 15776,
+      "sha256": "f13149ab96c23d035a255fcccedb4192c2103b8b44c1b1551dcdd0dd647a04b5",
+      "parts": [
+        {
+          "path": "packages/Wildborn_Combined_Wildlife_Editor_Setup.zip",
+          "bytes": 15776,
+          "sha256": "f13149ab96c23d035a255fcccedb4192c2103b8b44c1b1551dcdd0dd647a04b5",
+          "git_blob": "7507dfe0bf621621c90ce149a9303a2faf8380ac"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_Raven_Valley_Predator_Art_Candidate.zip",
+      "bytes": 5412802,
+      "sha256": "6510053a4993f2f6a3d19185336fb517cb929d26b35ae86d6c4c4f969ec3b65f",
+      "parts": [
+        {
+          "path": "packages/Wildborn_Raven_Valley_Predator_Art_Candidate.zip",
+          "bytes": 5412802,
+          "sha256": "6510053a4993f2f6a3d19185336fb517cb929d26b35ae86d6c4c4f969ec3b65f",
+          "git_blob": "48590aba3aaeca15af7b45fc90b664227d136216"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_Raven_Wildlife_Source_QA_Kit_v2.zip",
+      "bytes": 179227,
+      "sha256": "607c3b050815c5207c9d55395f69fb10a6c582272fa28021733406e7ef93d677",
+      "parts": [
+        {
+          "path": "packages/Wildborn_Raven_Wildlife_Source_QA_Kit_v2.zip",
+          "bytes": 179227,
+          "sha256": "607c3b050815c5207c9d55395f69fb10a6c582272fa28021733406e7ef93d677",
+          "git_blob": "293afd5b9f79068ba88251fa10566e32e964e9c5"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_WB-G4_Design_QA_Review.zip",
+      "bytes": 10861314,
+      "sha256": "75d31d1d51388cd260814cd3f2b7c3ea7a9c6a4423b271e070aecdbeb655cc91",
+      "parts": [
+        {
+          "path": "parts/Wildborn_WB-G4_Design_QA_Review.zip.part001",
+          "bytes": 5000000,
+          "sha256": "54bc5ed24acfe1ca0c48e54fdf00cc0e9f121d63e8eec0c58db353a625c41e9a",
+          "git_blob": "072b0d37d4967274e88bff68d607425b7fbacdd1"
+        },
+        {
+          "path": "parts/Wildborn_WB-G4_Design_QA_Review.zip.part002",
+          "bytes": 5000000,
+          "sha256": "46681251a5c0eb04d9db4ddfbe76e514648d1023836119e84ae2c9c7b053c32a",
+          "git_blob": "30a17f5ee06c20dfbeda942ff9fa56534954efc8"
+        },
+        {
+          "path": "parts/Wildborn_WB-G4_Design_QA_Review.zip.part003",
+          "bytes": 861314,
+          "sha256": "7ab85a59f3f14feb8fb3e0dc12d2ddb33715ba0de0ebacfad893e4b8bb4a2a6e",
+          "git_blob": "9e2a3b15b1aa03e207d41198ef0495da1b0896be"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_WB-G4_Growth_Handoff_Addendum.zip",
+      "bytes": 2068603,
+      "sha256": "bfdcb921573ce0c55daf54b767219ebb27c62edd7a3ecbdf33a7af80557543b7",
+      "parts": [
+        {
+          "path": "packages/Wildborn_WB-G4_Growth_Handoff_Addendum.zip",
+          "bytes": 2068603,
+          "sha256": "bfdcb921573ce0c55daf54b767219ebb27c62edd7a3ecbdf33a7af80557543b7",
+          "git_blob": "4d727a295959b5dfa3a242de9522259de97c2b8d"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_WB-G4_Hatching_V2_Review.zip",
+      "bytes": 8458924,
+      "sha256": "84ff39468067bf11137a9217ea77c46ed87fbad05ed638b5e61ef5144c9f3ccc",
+      "parts": [
+        {
+          "path": "parts/Wildborn_WB-G4_Hatching_V2_Review.zip.part001",
+          "bytes": 5000000,
+          "sha256": "5efa8e04b3282f56457c035d2e4457b5dca6662672ba2999f22670bdc7f4580d",
+          "git_blob": "271a1c4ae3a09fb5f3c727840634d7809b808d76"
+        },
+        {
+          "path": "parts/Wildborn_WB-G4_Hatching_V2_Review.zip.part002",
+          "bytes": 3458924,
+          "sha256": "ecc4bba90ecba535f5785452f8c2557457dccd6eac19e29ae63aeff7b19140ed",
+          "git_blob": "82e03cfd86d9162f3c9505725ce5ce6195dbef7f"
+        }
+      ]
+    },
+    {
+      "name": "Wildborn_WB-G4_Valley_Guild_Source_Delta.zip",
+      "bytes": 1377684,
+      "sha256": "889ebdf9f6bc7bc34ec69ec82ded24453afe72014c28c25614d061accee1d51c",
+      "parts": [
+        {
+          "path": "packages/Wildborn_WB-G4_Valley_Guild_Source_Delta.zip",
+          "bytes": 1377684,
+          "sha256": "889ebdf9f6bc7bc34ec69ec82ded24453afe72014c28c25614d061accee1d51c",
+          "git_blob": "8f8381b8c2d2afd7e1b9e7274690402ffac892ee"
+        }
+      ]
+    },
+    {
+      "name": "inspect_pine_native.py",
+      "bytes": 2953,
+      "sha256": "122ebd41b829251b287da4ec92773bf85f781ba1900d3b22c7e80ba21e8546b4",
+      "parts": [
+        {
+          "path": "packages/inspect_pine_native.py",
+          "bytes": 2953,
+          "sha256": "122ebd41b829251b287da4ec92773bf85f781ba1900d3b22c7e80ba21e8546b4",
+          "git_blob": "88199f499775c9c00b477bff25b2aa5b56da875c"
+        }
+      ]
+    },
+    {
+      "name": "setup_exact_starter_pine.py",
+      "bytes": 10961,
+      "sha256": "05ce334e6cac638e9782aaf0a10009f3b6d39cd2d3bc59a9c71cf0e66064ca6d",
+      "parts": [
+        {
+          "path": "packages/setup_exact_starter_pine.py",
+          "bytes": 10961,
+          "sha256": "05ce334e6cac638e9782aaf0a10009f3b6d39cd2d3bc59a9c71cf0e66064ca6d",
+          "git_blob": "2546b8b90fd4dc3577f0e4f5c64521e752b45ef2"
+        }
+      ]
+    }
+  ]
+}
